@@ -1,7 +1,7 @@
 from django import forms
 from wagtail.blocks import FieldBlock
 from wagtail.fields import RichTextField
-from wagtail_ckeditor.widgets import CKEditor
+from wagtail_ckeditor5.widgets import CKEditor
 
 
 class CKEditorBlock(FieldBlock):

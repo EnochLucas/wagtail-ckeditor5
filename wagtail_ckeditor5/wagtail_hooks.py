@@ -4,7 +4,7 @@ from django.utils.html import format_html, mark_safe
 from wagtail import hooks
 from wagtail.admin.rich_text.converters.editor_html import WhitelistRule
 from wagtail.whitelist import allow_without_attributes, attribute_rule
-from wagtail_ckeditor import settings as ck_settings
+from wagtail_ckeditor5 import settings as ck_settings
 
 
 @hooks.register("insert_editor_js")

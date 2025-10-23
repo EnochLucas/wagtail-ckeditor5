@@ -6,7 +6,7 @@ from wagtail.admin.panels import FieldPanel  # Use FieldPanel for rich text pane
 from wagtail.rich_text import expand_db_html
 
 
-from wagtail_ckeditor import settings as ck_settings
+from wagtail_ckeditor5 import settings as ck_settings
 
 
 # A simple cleaning function; update as needed.
