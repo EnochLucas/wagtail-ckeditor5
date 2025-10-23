@@ -4,10 +4,14 @@ import json
 from django.conf import settings
 
 CKEDITOR_JS = getattr(
-    settings, "WAGTAIL_CKEDITOR_JS", "wagtail_ckeditor5/ckeditor5/ckeditor5.js"
+    settings,
+    "WAGTAIL_CKEDITOR_JS",
+    "wagtail_ckeditor5/ckeditor5/ckeditor5/ckeditor5.js",
 )
 CKEDITOR_CSS = getattr(
-    settings, "WAGTAIL_CKEDITOR_CSS", "wagtail_ckeditor5/ckeditor5/ckeditor5.css"
+    settings,
+    "WAGTAIL_CKEDITOR_CSS",
+    "wagtail_ckeditor5/ckeditor5/ckeditor5/ckeditor5.css",
 )
 
 CKEDITOR_PLUGIN_IMPORTS = getattr(
