@@ -26,11 +26,11 @@ def ckeditorjs():
         '<script type="module" src="{js_src}"></script>'
         '<script type="module" src="{custom_js}"></script>',
         css_src=static(ck_settings.CKEDITOR_CSS),
-        custom_css=static("custom.css"),
+        custom_css=static("wagtail_ckeditor5/custom.css"),
         config=config_json,
         plugins=plugins_json,
         js_src=static(ck_settings.CKEDITOR_JS),
-        custom_js=static("wagtail-ckeditor.js"),
+        custom_js=static("wagtail_ckeditor5/wagtail-ckeditor.js"),
     )
 
 
